@@ -1,0 +1,803 @@
+[
+  {
+    "plot_id": "4",
+    "status": "sold",
+    "area_sq_yd": "214.31",
+    "dimensions": "51.3 \u00d7 39.8 ft",
+    "facing": "South & West (Corner)",
+    "price_note": "Prime entry plot",
+    "remarks": "Near main entrance gate on 40ft road"
+  },
+  {
+    "plot_id": "5",
+    "status": "sold",
+    "area_sq_yd": "258.78",
+    "dimensions": "56.2 / 61.4 \u00d7 39.5 ft",
+    "facing": "North & West (Corner)",
+    "price_note": "Prime entry corner",
+    "remarks": "Near main entrance gate on 40ft road"
+  },
+  {
+    "plot_id": "6",
+    "status": "sold",
+    "area_sq_yd": "258.78",
+    "dimensions": "61.4 / 64.1 \u00d7 19.1 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Area printed as 258.78 sq. yd. on map"
+  },
+  {
+    "plot_id": "7",
+    "status": "on_hold",
+    "area_sq_yd": "160.06",
+    "dimensions": "64.1 \u00d7 22 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "8",
+    "status": "available",
+    "area_sq_yd": "130.70",
+    "dimensions": "59.6 \u00d7 20 / 20.1 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "9",
+    "status": "available",
+    "area_sq_yd": "181.71",
+    "dimensions": "61.7 \u00d7 27.10 / 24.8 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "10",
+    "status": "available",
+    "area_sq_yd": "108.03",
+    "dimensions": "32.7 \u00d7 30.6 / 30.9 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "11",
+    "status": "available",
+    "area_sq_yd": "74.90",
+    "dimensions": "35.6 \u00d7 20 / 20.3 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "12",
+    "status": "available",
+    "area_sq_yd": "81.47",
+    "dimensions": "37.7 \u00d7 20 / 20.1 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "14",
+    "status": "available",
+    "area_sq_yd": "85.64",
+    "dimensions": "39.6 \u00d7 20 / 20.1 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "15",
+    "status": "available",
+    "area_sq_yd": "89.76",
+    "dimensions": "41.2 \u00d7 20 / 20.1 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "16",
+    "status": "available",
+    "area_sq_yd": "92.25",
+    "dimensions": "41.1 \u00d7 20 / 20 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "17",
+    "status": "available",
+    "area_sq_yd": "93.83",
+    "dimensions": "42.7 \u00d7 20 / 20 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "18",
+    "status": "available",
+    "area_sq_yd": "91",
+    "dimensions": "41.9 \u00d7 20 / 20.3 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "19",
+    "status": "sold",
+    "area_sq_yd": "212",
+    "dimensions": "45 \u00d7 42.5 ft",
+    "facing": "South & East (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "30ft road corner plot"
+  },
+  {
+    "plot_id": "20",
+    "status": "on_hold",
+    "area_sq_yd": "135",
+    "dimensions": "45 \u00d7 27 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 135 sq. yd. plot"
+  },
+  {
+    "plot_id": "21",
+    "status": "available",
+    "area_sq_yd": "135",
+    "dimensions": "45 \u00d7 27 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 135 sq. yd. plot"
+  },
+  {
+    "plot_id": "22",
+    "status": "available",
+    "area_sq_yd": "135",
+    "dimensions": "45 \u00d7 27 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 135 sq. yd. plot"
+  },
+  {
+    "plot_id": "23",
+    "status": "available",
+    "area_sq_yd": "135",
+    "dimensions": "45 \u00d7 27 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 135 sq. yd. plot"
+  },
+  {
+    "plot_id": "24",
+    "status": "on_hold",
+    "area_sq_yd": "135",
+    "dimensions": "45 \u00d7 27 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 135 sq. yd. plot"
+  },
+  {
+    "plot_id": "25",
+    "status": "sold",
+    "area_sq_yd": "212",
+    "dimensions": "45 \u00d7 42.5 ft",
+    "facing": "North & East (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "40ft & 30ft road corner plot"
+  },
+  {
+    "plot_id": "26",
+    "status": "sold",
+    "area_sq_yd": "212",
+    "dimensions": "45 \u00d7 42.5 ft",
+    "facing": "North & West (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "40ft & 30ft road corner plot"
+  },
+  {
+    "plot_id": "27",
+    "status": "available",
+    "area_sq_yd": "135",
+    "dimensions": "45 \u00d7 27 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 135 sq. yd. plot"
+  },
+  {
+    "plot_id": "28",
+    "status": "available",
+    "area_sq_yd": "135",
+    "dimensions": "45 \u00d7 27 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 135 sq. yd. plot"
+  },
+  {
+    "plot_id": "29",
+    "status": "available",
+    "area_sq_yd": "135",
+    "dimensions": "45 \u00d7 27 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 135 sq. yd. plot"
+  },
+  {
+    "plot_id": "30",
+    "status": "available",
+    "area_sq_yd": "135",
+    "dimensions": "45 \u00d7 27 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Labeled '31' on printed map (between 29 and 31)"
+  },
+  {
+    "plot_id": "31",
+    "status": "available",
+    "area_sq_yd": "135",
+    "dimensions": "45 \u00d7 27 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 135 sq. yd. plot"
+  },
+  {
+    "plot_id": "32",
+    "status": "available",
+    "area_sq_yd": "212",
+    "dimensions": "45 \u00d7 42.5 ft",
+    "facing": "South & West (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "30ft road corner plot"
+  },
+  {
+    "plot_id": "33",
+    "status": "sold",
+    "area_sq_yd": "240",
+    "dimensions": "51 \u00d7 42.5 ft",
+    "facing": "South & East (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "30ft road corner plot"
+  },
+  {
+    "plot_id": "34",
+    "status": "on_hold",
+    "area_sq_yd": "153",
+    "dimensions": "51 \u00d7 27 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 153 sq. yd. plot"
+  },
+  {
+    "plot_id": "35",
+    "status": "available",
+    "area_sq_yd": "153",
+    "dimensions": "51 \u00d7 27 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 153 sq. yd. plot"
+  },
+  {
+    "plot_id": "36",
+    "status": "available",
+    "area_sq_yd": "153",
+    "dimensions": "51 \u00d7 27 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 153 sq. yd. plot"
+  },
+  {
+    "plot_id": "37",
+    "status": "available",
+    "area_sq_yd": "153",
+    "dimensions": "51 \u00d7 27 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 153 sq. yd. plot"
+  },
+  {
+    "plot_id": "38",
+    "status": "on_hold",
+    "area_sq_yd": "153",
+    "dimensions": "51 \u00d7 27 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 153 sq. yd. plot"
+  },
+  {
+    "plot_id": "39",
+    "status": "sold",
+    "area_sq_yd": "240",
+    "dimensions": "51 \u00d7 42.5 ft",
+    "facing": "North & East (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "40ft & 30ft road corner plot"
+  },
+  {
+    "plot_id": "40",
+    "status": "sold",
+    "area_sq_yd": "240",
+    "dimensions": "51 \u00d7 42.5 ft",
+    "facing": "North & West (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "40ft & 30ft road corner plot"
+  },
+  {
+    "plot_id": "41",
+    "status": "available",
+    "area_sq_yd": "153",
+    "dimensions": "51 \u00d7 27 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 153 sq. yd. plot"
+  },
+  {
+    "plot_id": "42",
+    "status": "available",
+    "area_sq_yd": "153",
+    "dimensions": "51 \u00d7 27 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 153 sq. yd. plot"
+  },
+  {
+    "plot_id": "43",
+    "status": "available",
+    "area_sq_yd": "153",
+    "dimensions": "51 \u00d7 27 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 153 sq. yd. plot"
+  },
+  {
+    "plot_id": "44",
+    "status": "available",
+    "area_sq_yd": "153",
+    "dimensions": "51 \u00d7 27 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 153 sq. yd. plot"
+  },
+  {
+    "plot_id": "45",
+    "status": "available",
+    "area_sq_yd": "153",
+    "dimensions": "51 \u00d7 27 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 153 sq. yd. plot"
+  },
+  {
+    "plot_id": "46",
+    "status": "sold",
+    "area_sq_yd": "240",
+    "dimensions": "51 \u00d7 42.5 ft",
+    "facing": "South & West (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "30ft road corner plot"
+  },
+  {
+    "plot_id": "47",
+    "status": "sold",
+    "area_sq_yd": "200",
+    "dimensions": "34 \u00d7 53 ft",
+    "facing": "North & East (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "30ft road corner plot"
+  },
+  {
+    "plot_id": "48",
+    "status": "on_hold",
+    "area_sq_yd": "148.75",
+    "dimensions": "25.5 \u00d7 53 ft",
+    "facing": "North (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "49",
+    "status": "available",
+    "area_sq_yd": "150",
+    "dimensions": "25.5 \u00d7 53 ft",
+    "facing": "North (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "50",
+    "status": "available",
+    "area_sq_yd": "151.93",
+    "dimensions": "25.5 \u00d7 53 ft",
+    "facing": "North (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "51",
+    "status": "available",
+    "area_sq_yd": "153",
+    "dimensions": "25.5 \u00d7 53 ft",
+    "facing": "North (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "52",
+    "status": "available",
+    "area_sq_yd": "153",
+    "dimensions": "25.5 \u00d7 53 ft",
+    "facing": "North (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "53",
+    "status": "on_hold",
+    "area_sq_yd": "152.33",
+    "dimensions": "25.5 \u00d7 53 ft",
+    "facing": "North (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "54",
+    "status": "sold",
+    "area_sq_yd": "200",
+    "dimensions": "34 \u00d7 53 ft",
+    "facing": "North & West (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "30ft road corner plot"
+  },
+  {
+    "plot_id": "55-A",
+    "status": "available",
+    "area_sq_yd": "403",
+    "dimensions": "100 \u00d7 36.3 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "55-B",
+    "status": "available",
+    "area_sq_yd": "403",
+    "dimensions": "~100 \u00d7 36.3 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "56",
+    "status": "available",
+    "area_sq_yd": "390",
+    "dimensions": "~96.7 \u00d7 36.3 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "57",
+    "status": "available",
+    "area_sq_yd": "390",
+    "dimensions": "~96.7 \u00d7 36.3 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "58-A",
+    "status": "on_hold",
+    "area_sq_yd": "390",
+    "dimensions": "~96.7 \u00d7 36.3 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "58-B",
+    "status": "on_hold",
+    "area_sq_yd": "390",
+    "dimensions": "96.7 \u00d7 36.3 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Park facing / adjacent",
+    "remarks": "Adjacent to colony park"
+  },
+  {
+    "plot_id": "59",
+    "status": "sold",
+    "area_sq_yd": "633.07",
+    "dimensions": "94.5 \u00d7 60 ft",
+    "facing": "East & South (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "40ft & 30ft road corner plot"
+  },
+  {
+    "plot_id": "60",
+    "status": "on_hold",
+    "area_sq_yd": "502",
+    "dimensions": "96.65 \u00d7 46.8 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Large residential plot"
+  },
+  {
+    "plot_id": "61",
+    "status": "sold",
+    "area_sq_yd": "502",
+    "dimensions": "96.65 \u00d7 46.8 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Large residential plot"
+  },
+  {
+    "plot_id": "62",
+    "status": "sold",
+    "area_sq_yd": "175",
+    "dimensions": "51 \u00d7 30.8 ft",
+    "facing": "West & South (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "40ft & 30ft road corner plot"
+  },
+  {
+    "plot_id": "63",
+    "status": "available",
+    "area_sq_yd": "175",
+    "dimensions": "51 \u00d7 30.8 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 175 sq. yd. plot"
+  },
+  {
+    "plot_id": "64",
+    "status": "available",
+    "area_sq_yd": "175",
+    "dimensions": "51 \u00d7 30.8 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 175 sq. yd. plot"
+  },
+  {
+    "plot_id": "65",
+    "status": "available",
+    "area_sq_yd": "175",
+    "dimensions": "51 \u00d7 30.8 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 175 sq. yd. plot"
+  },
+  {
+    "plot_id": "66",
+    "status": "sold",
+    "area_sq_yd": "175",
+    "dimensions": "51 \u00d7 30.8 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 175 sq. yd. plot"
+  },
+  {
+    "plot_id": "67",
+    "status": "sold",
+    "area_sq_yd": "175",
+    "dimensions": "51 \u00d7 30.8 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 175 sq. yd. plot"
+  },
+  {
+    "plot_id": "68",
+    "status": "on_hold",
+    "area_sq_yd": "175",
+    "dimensions": "51 \u00d7 30.8 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 175 sq. yd. plot"
+  },
+  {
+    "plot_id": "69",
+    "status": "available",
+    "area_sq_yd": "175",
+    "dimensions": "51 \u00d7 30.8 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 175 sq. yd. plot"
+  },
+  {
+    "plot_id": "70",
+    "status": "available",
+    "area_sq_yd": "175",
+    "dimensions": "51 \u00d7 30.8 ft",
+    "facing": "East (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": "Standard 175 sq. yd. plot"
+  },
+  {
+    "plot_id": "71",
+    "status": "sold",
+    "area_sq_yd": "175",
+    "dimensions": "51 \u00d7 30.8 ft",
+    "facing": "East & South (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "40ft & 30ft road corner plot"
+  },
+  {
+    "plot_id": "72",
+    "status": "sold",
+    "area_sq_yd": "220",
+    "dimensions": "45 \u00d7 44 ft",
+    "facing": "South & West (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "40ft & 30ft road corner plot"
+  },
+  {
+    "plot_id": "73",
+    "status": "on_hold",
+    "area_sq_yd": "265",
+    "dimensions": "65.1 \u00d7 36.7 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "74",
+    "status": "available",
+    "area_sq_yd": "265",
+    "dimensions": "65.1 \u00d7 36.7 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "75",
+    "status": "on_hold",
+    "area_sq_yd": "267.5",
+    "dimensions": "65.5 \u00d7 36.7 ft",
+    "facing": "West (30ft Road)",
+    "price_note": "Call for current rate",
+    "remarks": ""
+  },
+  {
+    "plot_id": "81",
+    "status": "sold",
+    "area_sq_yd": "220.0",
+    "dimensions": "45 \u00d7 44 ft",
+    "facing": "South & East (Corner)",
+    "price_note": "Corner PLC applicable",
+    "remarks": "40ft road corner plot"
+  },
+  {
+    "plot_id": "S-4",
+    "status": "sold",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-5",
+    "status": "sold",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-6",
+    "status": "on_hold",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-7",
+    "status": "available",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-8",
+    "status": "available",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-9",
+    "status": "available",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-10",
+    "status": "available",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-11",
+    "status": "sold",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-12",
+    "status": "sold",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-13",
+    "status": "on_hold",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-14",
+    "status": "available",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-15",
+    "status": "available",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-16",
+    "status": "available",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-17",
+    "status": "available",
+    "area_sq_yd": "27.78",
+    "dimensions": "25 \u00d7 10 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Commercial shop unit"
+  },
+  {
+    "plot_id": "S-18",
+    "status": "available",
+    "area_sq_yd": "33.33",
+    "dimensions": "25 \u00d7 12 ft",
+    "facing": "East (Highway Side)",
+    "price_note": "Commercial shop",
+    "remarks": "Wider corner commercial shop (25 \u00d7 12 ft)"
+  }
+]

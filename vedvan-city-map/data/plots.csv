@@ -1,0 +1,90 @@
+plot_id,status,area_sq_yd,dimensions,facing,price_note,remarks
+4,sold,214.31,51.3 × 39.8 ft,South & West (Corner),Prime entry plot,Near main entrance gate on 40ft road
+5,sold,258.78,56.2 / 61.4 × 39.5 ft,North & West (Corner),Prime entry corner,Near main entrance gate on 40ft road
+6,sold,258.78,61.4 / 64.1 × 19.1 ft,West (30ft Road),Call for current rate,Area printed as 258.78 sq. yd. on map
+7,on_hold,160.06,64.1 × 22 ft,West (30ft Road),Call for current rate,
+8,available,130.70,59.6 × 20 / 20.1 ft,West (30ft Road),Call for current rate,
+9,available,181.71,61.7 × 27.10 / 24.8 ft,West (30ft Road),Call for current rate,
+10,available,108.03,32.7 × 30.6 / 30.9 ft,West (30ft Road),Call for current rate,
+11,available,74.90,35.6 × 20 / 20.3 ft,West (30ft Road),Call for current rate,
+12,available,81.47,37.7 × 20 / 20.1 ft,West (30ft Road),Call for current rate,
+14,available,85.64,39.6 × 20 / 20.1 ft,West (30ft Road),Call for current rate,
+15,available,89.76,41.2 × 20 / 20.1 ft,West (30ft Road),Call for current rate,
+16,available,92.25,41.1 × 20 / 20 ft,West (30ft Road),Call for current rate,
+17,available,93.83,42.7 × 20 / 20 ft,West (30ft Road),Call for current rate,
+18,available,91,41.9 × 20 / 20.3 ft,West (30ft Road),Call for current rate,
+19,sold,212,45 × 42.5 ft,South & East (Corner),Corner PLC applicable,30ft road corner plot
+20,on_hold,135,45 × 27 ft,East (30ft Road),Call for current rate,Standard 135 sq. yd. plot
+21,available,135,45 × 27 ft,East (30ft Road),Call for current rate,Standard 135 sq. yd. plot
+22,available,135,45 × 27 ft,East (30ft Road),Call for current rate,Standard 135 sq. yd. plot
+23,available,135,45 × 27 ft,East (30ft Road),Call for current rate,Standard 135 sq. yd. plot
+24,on_hold,135,45 × 27 ft,East (30ft Road),Call for current rate,Standard 135 sq. yd. plot
+25,sold,212,45 × 42.5 ft,North & East (Corner),Corner PLC applicable,40ft & 30ft road corner plot
+26,sold,212,45 × 42.5 ft,North & West (Corner),Corner PLC applicable,40ft & 30ft road corner plot
+27,available,135,45 × 27 ft,West (30ft Road),Call for current rate,Standard 135 sq. yd. plot
+28,available,135,45 × 27 ft,West (30ft Road),Call for current rate,Standard 135 sq. yd. plot
+29,available,135,45 × 27 ft,West (30ft Road),Call for current rate,Standard 135 sq. yd. plot
+30,available,135,45 × 27 ft,West (30ft Road),Call for current rate,Labeled '31' on printed map (between 29 and 31)
+31,available,135,45 × 27 ft,West (30ft Road),Call for current rate,Standard 135 sq. yd. plot
+32,available,212,45 × 42.5 ft,South & West (Corner),Corner PLC applicable,30ft road corner plot
+33,sold,240,51 × 42.5 ft,South & East (Corner),Corner PLC applicable,30ft road corner plot
+34,on_hold,153,51 × 27 ft,East (30ft Road),Call for current rate,Standard 153 sq. yd. plot
+35,available,153,51 × 27 ft,East (30ft Road),Call for current rate,Standard 153 sq. yd. plot
+36,available,153,51 × 27 ft,East (30ft Road),Call for current rate,Standard 153 sq. yd. plot
+37,available,153,51 × 27 ft,East (30ft Road),Call for current rate,Standard 153 sq. yd. plot
+38,on_hold,153,51 × 27 ft,East (30ft Road),Call for current rate,Standard 153 sq. yd. plot
+39,sold,240,51 × 42.5 ft,North & East (Corner),Corner PLC applicable,40ft & 30ft road corner plot
+40,sold,240,51 × 42.5 ft,North & West (Corner),Corner PLC applicable,40ft & 30ft road corner plot
+41,available,153,51 × 27 ft,West (30ft Road),Call for current rate,Standard 153 sq. yd. plot
+42,available,153,51 × 27 ft,West (30ft Road),Call for current rate,Standard 153 sq. yd. plot
+43,available,153,51 × 27 ft,West (30ft Road),Call for current rate,Standard 153 sq. yd. plot
+44,available,153,51 × 27 ft,West (30ft Road),Call for current rate,Standard 153 sq. yd. plot
+45,available,153,51 × 27 ft,West (30ft Road),Call for current rate,Standard 153 sq. yd. plot
+46,sold,240,51 × 42.5 ft,South & West (Corner),Corner PLC applicable,30ft road corner plot
+47,sold,200,34 × 53 ft,North & East (Corner),Corner PLC applicable,30ft road corner plot
+48,on_hold,148.75,25.5 × 53 ft,North (30ft Road),Call for current rate,
+49,available,150,25.5 × 53 ft,North (30ft Road),Call for current rate,
+50,available,151.93,25.5 × 53 ft,North (30ft Road),Call for current rate,
+51,available,153,25.5 × 53 ft,North (30ft Road),Call for current rate,
+52,available,153,25.5 × 53 ft,North (30ft Road),Call for current rate,
+53,on_hold,152.33,25.5 × 53 ft,North (30ft Road),Call for current rate,
+54,sold,200,34 × 53 ft,North & West (Corner),Corner PLC applicable,30ft road corner plot
+55-A,available,403,100 × 36.3 ft,East (30ft Road),Call for current rate,
+55-B,available,403,~100 × 36.3 ft,East (30ft Road),Call for current rate,
+56,available,390,~96.7 × 36.3 ft,East (30ft Road),Call for current rate,
+57,available,390,~96.7 × 36.3 ft,East (30ft Road),Call for current rate,
+58-A,on_hold,390,~96.7 × 36.3 ft,East (30ft Road),Call for current rate,
+58-B,on_hold,390,96.7 × 36.3 ft,East (30ft Road),Park facing / adjacent,Adjacent to colony park
+59,sold,633.07,94.5 × 60 ft,East & South (Corner),Corner PLC applicable,40ft & 30ft road corner plot
+60,on_hold,502,96.65 × 46.8 ft,East (30ft Road),Call for current rate,Large residential plot
+61,sold,502,96.65 × 46.8 ft,East (30ft Road),Call for current rate,Large residential plot
+62,sold,175,51 × 30.8 ft,West & South (Corner),Corner PLC applicable,40ft & 30ft road corner plot
+63,available,175,51 × 30.8 ft,West (30ft Road),Call for current rate,Standard 175 sq. yd. plot
+64,available,175,51 × 30.8 ft,West (30ft Road),Call for current rate,Standard 175 sq. yd. plot
+65,available,175,51 × 30.8 ft,West (30ft Road),Call for current rate,Standard 175 sq. yd. plot
+66,sold,175,51 × 30.8 ft,West (30ft Road),Call for current rate,Standard 175 sq. yd. plot
+67,sold,175,51 × 30.8 ft,East (30ft Road),Call for current rate,Standard 175 sq. yd. plot
+68,on_hold,175,51 × 30.8 ft,East (30ft Road),Call for current rate,Standard 175 sq. yd. plot
+69,available,175,51 × 30.8 ft,East (30ft Road),Call for current rate,Standard 175 sq. yd. plot
+70,available,175,51 × 30.8 ft,East (30ft Road),Call for current rate,Standard 175 sq. yd. plot
+71,sold,175,51 × 30.8 ft,East & South (Corner),Corner PLC applicable,40ft & 30ft road corner plot
+72,sold,220,45 × 44 ft,South & West (Corner),Corner PLC applicable,40ft & 30ft road corner plot
+73,on_hold,265,65.1 × 36.7 ft,West (30ft Road),Call for current rate,
+74,available,265,65.1 × 36.7 ft,West (30ft Road),Call for current rate,
+75,on_hold,267.5,65.5 × 36.7 ft,West (30ft Road),Call for current rate,
+81,sold,220.0,45 × 44 ft,South & East (Corner),Corner PLC applicable,40ft road corner plot
+S-4,sold,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-5,sold,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-6,on_hold,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-7,available,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-8,available,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-9,available,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-10,available,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-11,sold,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-12,sold,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-13,on_hold,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-14,available,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-15,available,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-16,available,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-17,available,27.78,25 × 10 ft,East (Highway Side),Commercial shop,Commercial shop unit
+S-18,available,33.33,25 × 12 ft,East (Highway Side),Commercial shop,Wider corner commercial shop (25 × 12 ft)
